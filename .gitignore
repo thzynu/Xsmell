@@ -1,0 +1,16 @@
+.venv/
+venv/
+env/
+models/*.pkl
+dataset/*.csv
+__pycache__/
+*.pyc
+*.pyo
+logs/*.log
+results/*.csv
+results/*.txt
+results/*.xlsx
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
